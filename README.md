@@ -1,7 +1,7 @@
-# PHÂN TÍCH DỮ LIỆU CHẤT LƯỢNG KHÔNG KHÍ TẠI HÀ NỘI
+# PHÂN TÍCH DỮ LIỆU CHẤT LƯỢNG KHÔNG KHÍ TẠI HÀ NỘI VÀ HỒ CHÍ MINH
 
 ## 1. Giới thiệu
-Dự án xây dựng chương trình sử dụng Python để xử lý, phân tích và trực quan hóa dữ liệu chất lượng không khí tại Hà Nội.
+Chương trình sử dụng Python để xử lý, phân tích và trực quan hóa dữ liệu chất lượng không khí tại Hà Nội.
 
 ## 2. Mục tiêu
 - Khám phá và đánh giá tổng quan bộ dữ liệu.
@@ -10,8 +10,7 @@ Dự án xây dựng chương trình sử dụng Python để xử lý, phân t�
 - Trực quan hóa dữ liệu thông qua các biểu đồ.
 - Đưa ra nhận xét về tình hình chất lượng không khí tại Hà Nội.
 
-## 3. Công nghệ sử dụng
-- Python
+## 3. Thư viện sử dụng
 - NumPy
 - Pandas
 - Matplotlib
@@ -23,22 +22,8 @@ Dự án xây dựng chương trình sử dụng Python để xử lý, phân t�
 - Phân tích xu hướng và tương quan.
 - Trực quan hóa kết quả phân tích.
 
-## 5. Hướng dẫn chạy chương trình
-
-Cài đặt các thư viện cần thiết:
-
-```bash
-pip install numpy pandas matplotlib
-```
-
-Chạy chương trình:
-
-```bash
-python main.py
-```
-
-## 6. Nguồn dữ liệu
-Bộ dữ liệu sử dụng trong bài tập lớn: [Bổ sung nguồn dữ liệu tại đây].
+## 5. Nguồn dữ liệu
+Bộ dữ liệu sử dụng trong bài tập lớn: Dữ liệu trên website OpenAQ.
 
 ## 7. Tác giả
-Bài tập lớn môn học – Phân tích dữ liệu bằng Python.
+byme&chatgpt,gemini
