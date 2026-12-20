@@ -319,8 +319,6 @@ def main():
     # 4. Phân tích và trực quan hóa trả lời 2 câu hỏi
     analyze_pollutant_co_variation(cleaned_datasets)
     analyze_intra_station_temporal_patterns(cleaned_datasets)
-    compare_stations_across_time(cleaned_datasets)
-
     print("\n" + "=" * 80)
     print("HOÀN TẤT QUÁ TRÌNH PHÂN TÍCH VÀ XUẤT BIỂU ĐỒ!")
     print("=" * 80)
